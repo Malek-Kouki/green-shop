@@ -1,0 +1,42 @@
+.bloc-card .sale-badge {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: #46a358;
+  color: white;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 4px 8px;
+}
+
+.bloc-card img {
+  max-width: 250px;
+  max-height: 250px;
+  object-fit: contain;
+  margin: auto;
+}
+
+.bloc-card .card.product-card {
+  border: none;
+}
+
+.bloc-card .card-body {
+  background: #f5f5f5;
+}
+
+.bloc-card .card-body h6 {
+  font-size: 15px;
+  font-weight: 400;
+  color: #3d3d3d;
+}
+
+.bloc-card .card-body p {
+  font-size: 17px;
+  font-weight: 700;
+  color: #46a358;
+  margin-bottom: 0;
+}
+
+.bloc-card .card.product-card:hover {
+  opacity: 0.5;
+}
