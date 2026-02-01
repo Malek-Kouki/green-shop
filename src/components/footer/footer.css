@@ -1,0 +1,58 @@
+.footer-top.container {
+  background: #fbfbfb;
+  border-bottom: 1px solid #46a35833;
+  padding: 32px 23px 27px 23px;
+}
+
+.footer-top ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-top h6 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #3d3d3d;
+}
+
+.footer-top li a {
+  font-size: 13px;
+  font-weight: 400;
+  color: #3d3d3d;
+  line-height: 30px;
+  text-decoration: none;
+}
+
+.footer-top li a:hover {
+  color: #46a358;
+}
+
+.social-icons {
+  display: flex;
+  gap: 10px;
+}
+
+.social-icons .icon {
+  border: 1px solid #46a35833;
+  border-radius: 4px;
+  padding: 3px;
+  width: 30px;
+  height: 30px;
+  text-align: center;
+}
+
+.social-icons .icon:hover {
+  opacity: 0.5;
+}
+
+h6.payment {
+  margin-top: 33px;
+}
+
+.footer-bottom {
+  font-size: 13px;
+  font-weight: 400;
+  color: #3d3d3d;
+  text-align: center;
+  padding: 7px 0 13px 0;
+}
