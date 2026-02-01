@@ -1,0 +1,29 @@
+.contact.container {
+  background: #46a3581a;
+  border-top: 1px solid #46a3581a;
+  border-bottom: 1px solid #46a3581a;
+}
+
+.bloc-contact {
+  display: flex;
+  gap: 5px;
+}
+
+.bloc-contact p {
+  font-size: 13px;
+  font-weight: 400;
+  color: #3d3d3d;
+  margin-bottom: 0;
+}
+
+@media (max-width: 991px) {
+  .bloc-contact.call {
+    padding-top: 15px;
+  }
+}
+
+@media (max-width: 767px) {
+  .bloc-contact {
+    padding-top: 15px;
+  }
+}

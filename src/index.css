@@ -1,0 +1,29 @@
+* {
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  scroll-behavior: smooth;
+}
+
+.logo {
+  transition: transform 0.2s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+.container.content {
+  padding: 30px 25px;
+}
+
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1200px !important;
+  }
+}

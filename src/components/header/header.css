@@ -1,0 +1,80 @@
+.main-navbar {
+  border-bottom: 0.3px solid #46a35880;
+  max-width: 1200px;
+  margin: auto;
+  position: relative;
+}
+
+button.navButton {
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.navbar-nav {
+  gap: 10px;
+}
+
+.buttonBloc {
+  gap: 30px;
+  padding: 10px 0;
+}
+
+button.loginButton,
+button.loginButton:hover {
+  gap: 4px;
+  background: #46a358 !important;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  padding: 6px 17px;
+}
+
+button.btn.btn-primary:hover {
+  background: transparent;
+  opacity: 0.5;
+}
+
+.nav-item-link.active {
+  font-weight: 700;
+  color: #46a358 !important;
+}
+
+.nav-item-link.nav-link:hover {
+  color: #46a358;
+}
+
+@media (min-width: 992px) {
+  .navbar-expand-lg .navbar-nav .nav-link {
+    padding-right: 0 !important;
+    padding-left: 0 !important;
+  }
+
+  .nav-item-link {
+    position: relative;
+    padding-bottom: 12px;
+  }
+
+  .nav-item-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -20px;
+    width: 0%;
+    height: 3px;
+    background-color: #46a358;
+    transition: width 0.3s ease;
+  }
+
+  .nav-item-link.active::after {
+    width: 100%;
+  }
+
+  .navbar-nav {
+    gap: 50px;
+  }
+
+  .buttonBloc {
+    padding: 0;
+  }
+}

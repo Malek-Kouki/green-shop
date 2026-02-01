@@ -1,0 +1,18 @@
+.blocTabs ul.nav.nav-tabs {
+  margin-bottom: 31px;
+  border: none;
+}
+
+.blocTabs button.nav-link.active {
+  color: #46a358;
+  font-weight: 700;
+  border: none;
+  border-bottom: 2px solid #46a358;
+}
+
+.blocTabs button.nav-link {
+  font-size: 15px;
+  font-weight: 400;
+  color: #3d3d3d;
+  border: none;
+}
