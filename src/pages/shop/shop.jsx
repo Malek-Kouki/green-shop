@@ -5,7 +5,7 @@ import Container from "react-bootstrap/Container";
 
 function Shop() {
   return (
-    <Container className="py-5">
+    <Container className="shop content">
       <Routes>
         <Route path="/" element={<ProductGrid activeTab="all" />} />
         <Route path=":id" element={<ProductPage />} />
